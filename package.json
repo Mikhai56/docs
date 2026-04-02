@@ -46,7 +46,7 @@
     "ethers": "5.7.2",
     "framer-motion": "6.5.1",
     "js-yaml": "4.1.0",
-    "lodash-es": "4.17.21",
+    "lodash-es": "4.18.1",
     "moment": "^2.30.1",
     "next": "14.2.5",
     "next-redux-wrapper": "8.1.0",
